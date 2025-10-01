@@ -95,7 +95,6 @@ st.sidebar.subheader("🤖 Model Details")
 st.sidebar.markdown(f"""
 - **Model Type:** Logistic Regression
 - **Feature Extraction:** TF-IDF Vectorizer
-- **Test Accuracy:** `{st.session_state.accuracy * 100:.2f}%`
 """)
 
 st.sidebar.info("The model was trained on a public dataset of thousands of emails.")
