@@ -105,7 +105,17 @@ if 'accuracy' in st.session_state:
 else:
     st.sidebar.info("Accuracy calculation pending.")
 
-
+# --- NEW EXPANDER: Quick Guide ---
+with st.expander("💡 Quick Guide: How to Use"):
+    st.markdown("""
+    This application is designed for quick spam detection. Follow these simple steps:
+    1.  **Copy Email Content:** Copy the full text (including the subject line, if available) of the email you want to check.
+    2.  **Paste Below:** Paste the text into the large text box labeled "Type or paste your email content here:".
+    3.  **Classify:** Click the **"Classify Email"** button.
+    4.  **Review:** The app will instantly tell you if the email is likely **Spam (🚫)** or **Ham (✅)** based on its trained knowledge.
+    
+    You can also check the side panel for model details and use the other expanders below to see examples and how the model works!
+    """)
 
 # Expander for examples
 with st.expander("🤔 Not sure what to test? Try these examples!"):
