@@ -104,3 +104,17 @@ if 'accuracy' in st.session_state:
     st.sidebar.metric(label="Model Accuracy on Test Set", value=f"{st.session_state.accuracy*100:.2f}%")
 else:
     st.sidebar.info("Accuracy calculation pending.")
+
+# Expander for examples
+with st.expander("🤔 Not sure what to test? Try these examples!"):
+    st.markdown("#### Ham Example")
+    st.code(
+        "Subject: Project Update\n\nHi team,\n\nJust a reminder that our weekly project sync is tomorrow at 10 AM. Please come prepared with your updates.\n\nSee you then,\nAlex",
+        language=None
+    )
+    
+    st.markdown("#### Spam Example")
+    st.code(
+        "Subject: URGENT: Your Account is Suspended!!\n\nDear Customer,\n\nWe detected unusual activity on your account. For your safety, we have suspended it. You must verify your identity IMMEDIATELY to avoid permanent closure.\n\nClick here: http://bit.ly/fake-link-123\n\nThank you,\nYour Bank Security Team",
+        language=None
+    )
