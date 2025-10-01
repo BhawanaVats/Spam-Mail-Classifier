@@ -118,3 +118,8 @@ with st.expander("🤔 Not sure what to test? Try these examples!"):
         "Subject: URGENT: Your Account is Suspended!!\n\nDear Customer,\n\nWe detected unusual activity on your account. For your safety, we have suspended it. You must verify your identity IMMEDIATELY to avoid permanent closure.\n\nClick here: http://bit.ly/fake-link-123\n\nThank you,\nYour Bank Security Team",
         language=None
     )
+
+# Expander for data preview
+with st.expander("Show me a preview of the training data"):
+    st.write("Here are the first 5 rows of the dataset used (1 = Ham, 0 = Spam):")
+    st.dataframe(data_head)
