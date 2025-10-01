@@ -105,17 +105,29 @@ if 'accuracy' in st.session_state:
 else:
     st.sidebar.info("Accuracy calculation pending.")
 
+# --- NEW EXPANDER: Quick Guide ---
+with st.expander("💡 Quick Guide: How to Use"):
+    st.markdown("""
+    This application is designed for quick spam detection. Follow these simple steps:
+    1.  **Copy Email Content:** Copy the full text (including the subject line, if available) of the email you want to check.
+    2.  **Paste Below:** Paste the text into the large text box labeled "Type or paste your email content here:".
+    3.  **Classify:** Click the **"Classify Email"** button.
+    4.  **Review:** The app will instantly tell you if the email is likely **Spam (🚫)** or **Ham (✅)** based on its trained knowledge.
+    
+    You can also check the side panel for model details and use the other expanders below to see examples and how the model works!
+    """)
+
 # Expander for examples
 with st.expander("🤔 Not sure what to test? Try these examples!"):
     st.markdown("#### Ham Example")
     st.code(
-        "Subject: Project Update\n\nHi team,\n\nJust a reminder that our weekly project sync is tomorrow at 10 AM. Please come prepared with your updates.\n\nSee you then,\nAlex",
+        "Subject: As per your request 'Melle Melle (Oru Minnaminunginte Nurungu Vettam)' has been set as your callertune for all Callers. Press *9 to copy your friends Callertune",
         language=None
     )
     
     st.markdown("#### Spam Example")
     st.code(
-        "Subject: URGENT: Your Account is Suspended!!\n\nDear Customer,\n\nWe detected unusual activity on your account. For your safety, we have suspended it. You must verify your identity IMMEDIATELY to avoid permanent closure.\n\nClick here: http://bit.ly/fake-link-123\n\nThank you,\nYour Bank Security Team",
+        "Subject: WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061701461. Claim code KL341. Valid 12 hours only.",
         language=None
     )
 
@@ -123,3 +135,4 @@ with st.expander("🤔 Not sure what to test? Try these examples!"):
 with st.expander("Show me a preview of the training data"):
     st.write("Here are the first 5 rows of the dataset used (1 = Ham, 0 = Spam):")
     st.dataframe(data_head)
+
