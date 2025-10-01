@@ -75,12 +75,8 @@ if btn:
         # Display Result
         if prediction[0] == 1:
             st.success("✅ This looks like a **Ham Mail** (Not Spam).", icon="🎉")
-            st.write(f"Confidence (Ham): **{prediction_proba[0][1]*100:.2f}%**")
-            st.balloons()
-            # st.snow()
         else:
             st.error("🚨 This looks like a **Spam Mail**.", icon="🚫")
-            st.write(f"Confidence (Spam): **{prediction_proba[0][0]*100:.2f}%**")
     else:
         st.warning("Please enter some email text to classify.", icon="⚠️")
 
