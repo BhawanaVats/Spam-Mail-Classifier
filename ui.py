@@ -97,3 +97,10 @@ st.sidebar.markdown(f"""
 """)
 
 st.sidebar.info("The model was trained on a public dataset of thousands of emails.")
+
+# Accuracy in sidebar
+st.sidebar.markdown("---")
+if 'accuracy' in st.session_state:
+    st.sidebar.metric(label="Model Accuracy on Test Set", value=f"{st.session_state.accuracy*100:.2f}%")
+else:
+    st.sidebar.info("Accuracy calculation pending.")
