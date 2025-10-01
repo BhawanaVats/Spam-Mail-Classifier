@@ -81,3 +81,19 @@ if btn:
         st.warning("Please enter some email text to classify.", icon="⚠️")
 
 
+# --- Sidebar ---
+st.sidebar.header("About This App")
+st.sidebar.markdown("""
+This app uses a Machine Learning model to classify emails as **spam** or **ham** (not spam).
+
+It was built using Streamlit, Pandas, and Scikit-learn.
+""")
+
+st.sidebar.subheader("🤖 Model Details")
+st.sidebar.markdown(f"""
+- **Model Type:** Logistic Regression
+- **Feature Extraction:** TF-IDF Vectorizer
+- **Test Accuracy:** `{st.session_state.accuracy * 100:.2f}%`
+""")
+
+st.sidebar.info("The model was trained on a public dataset of thousands of emails.")
